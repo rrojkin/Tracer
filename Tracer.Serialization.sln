@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tracer.Serialization.Json", "serializers\Tracer.Serialization.Json\Tracer.Serialization.Json.csproj", "{E7CEBC50-F61E-4903-B8C0-730F7A35DB47}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tracer.Serialization.Xml", "serializers\Tracer.Serialization.Xml\Tracer.Serialization.Xml.csproj", "{E9291028-CFF6-4085-8CDF-5F22AC45472A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tracer.Serialization.Yaml", "serializers\Tracer.Serialization.Yaml\Tracer.Serialization.Yaml.csproj", "{1588B641-C0FA-4400-ADDB-6ACBE2E6DFA0}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Tracer.Serialization.Abstractions", "Tracer.Serialization.Abstractions\Tracer.Serialization.Abstractions.csproj", "{6255FFA2-4205-4EDE-B896-2F530EEE525C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E7CEBC50-F61E-4903-B8C0-730F7A35DB47}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E7CEBC50-F61E-4903-B8C0-730F7A35DB47}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E7CEBC50-F61E-4903-B8C0-730F7A35DB47}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E7CEBC50-F61E-4903-B8C0-730F7A35DB47}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E9291028-CFF6-4085-8CDF-5F22AC45472A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E9291028-CFF6-4085-8CDF-5F22AC45472A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E9291028-CFF6-4085-8CDF-5F22AC45472A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E9291028-CFF6-4085-8CDF-5F22AC45472A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1588B641-C0FA-4400-ADDB-6ACBE2E6DFA0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1588B641-C0FA-4400-ADDB-6ACBE2E6DFA0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1588B641-C0FA-4400-ADDB-6ACBE2E6DFA0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1588B641-C0FA-4400-ADDB-6ACBE2E6DFA0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6255FFA2-4205-4EDE-B896-2F530EEE525C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6255FFA2-4205-4EDE-B896-2F530EEE525C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6255FFA2-4205-4EDE-B896-2F530EEE525C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6255FFA2-4205-4EDE-B896-2F530EEE525C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {65580901-76AD-4D54-9D4C-4E3E9BEBC31C}
+	EndGlobalSection
+EndGlobal
